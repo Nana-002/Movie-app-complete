@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Movie Explorer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>🎬 Movie Explorer</h1>
+    <button id="toggleMode">🌙</button>
+  </header>
+
+  <div class="search-box">
+    <input type="text" id="searchInput" placeholder="Search movies...">
+    <button onclick="searchMovies()">Search</button>
+  </div>
+
+  <div id="movies"></div>
+
+  <!-- Modal -->
+  <div id="modal" class="modal hidden">
+    <div class="modal-content">
+      <span id="closeModal">&times;</span>
+      <div id="modalDetails"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
